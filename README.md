@@ -26,6 +26,7 @@ I’m a Backend developer with experience in creating web applications and serve
 |<img src="./assets/winter.png" height="15"/> wintercms/laravel-config-writer | [all PRs](https://github.com/wintercms/laravel-config-writer/pulls?q=is%3Apr+author%3Aartengin+is%3Aclosed)|  
 |<img src="./assets/laravel-logo.png" height="16"/> laravelsu/laravel.su | [all PRs](https://github.com/laravelsu/laravel.su/pulls?q=is%3Apr+author%3Aartengin+is%3Aclosed)|  
 |<img src="./assets/hexlet.png" height="16"/> Hexlet/hexlet-sicp | [all PRs](https://github.com/Hexlet/hexlet-sicp/pulls?q=is%3Apr+author%3Aartengin+is%3Aclosed)|
+|<img src="./assets/agnix.png" height="16"/> agent-sh/agnix | [all PRs](https://github.com/agent-sh/agnix/pulls?q=is%3Apr+author%3Aartengin+is%3Aclosed)|
 
 ## Other about me
 📚 Reading books is an important part of my life.  
