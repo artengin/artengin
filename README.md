@@ -21,7 +21,8 @@ I'm a backend developer with experience in building web applications and backend
 |<img src="./assets/ronasit.png" height="15"/> RonasIT/laravel-helpers | [all PRs](https://github.com/RonasIT/laravel-helpers/pulls?q=is%3Apr+author%3Aartengin+is%3Amerged)|  
 |<img src="./assets/ronasit.png" height="15"/> RonasIT/laravel-project-create | [all PRs](https://github.com/RonasIT/laravel-project-create/pulls?q=is%3Apr+author%3Aartengin+is%3Amerged)|  
 |<img src="./assets/agnix.png" height="16"/> agent-sh/agnix | [all PRs](https://github.com/agent-sh/agnix/pulls?q=is%3Apr+author%3Aartengin+is%3Amerged)|  
-|<img src="./assets/winter.png" height="15"/> wintercms/laravel-config-writer | [all PRs](https://github.com/wintercms/laravel-config-writer/pulls?q=is%3Apr+author%3Aartengin+is%3Amerged)|
+|<img src="./assets/winter.png" height="15"/> wintercms/laravel-config-writer | [all PRs](https://github.com/wintercms/laravel-config-writer/pulls?q=is%3Apr+author%3Aartengin+is%3Amerged)|  
+|<img src="./assets/koreader.png" height="15"/> koreader/koreader | [all PRs](https://github.com/koreader/koreader/pulls?q=is%3Apr+author%3Aartengin+is%3Amerged)|
 
 ## Beyond code
 📚 Reading books is an important part of my life.  
